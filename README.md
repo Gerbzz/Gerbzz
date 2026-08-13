@@ -19,6 +19,7 @@ I design and build Shopify storefronts, WordPress service websites, React interf
 ## Free planning tool
 
 Use the [Website Project Brief Builder](https://prowebdevsolutions.com/tools/website-project-brief/) to define the business goal, audience, project type, capabilities, budget, timeline, content, constraints, and success criteria before comparing web design or development proposals. The tool is free, vendor-neutral, copyable, printable, and does not submit or store answers.
+
 ## Selected work
 
 - [RiotLoom](https://prowebdevsolutions.com/work/riotloom/) — a complete Shopify Online Store 2.0 theme system for independent fashion labels.
