@@ -14,6 +14,7 @@ I design and build Shopify storefronts, WordPress service websites, React interf
 - [Clearwater web design](https://prowebdevsolutions.com/clearwater-web-design/)
 - [Clearwater web development](https://prowebdevsolutions.com/clearwater-web-development/)
 - [Clearwater Shopify development](https://prowebdevsolutions.com/clearwater-shopify-development/)
+- [Clearwater ecommerce development](https://prowebdevsolutions.com/clearwater-ecommerce-development/)
 - [Clearwater WordPress development](https://prowebdevsolutions.com/clearwater-wordpress-development/)
 
 ## Free planning tool
