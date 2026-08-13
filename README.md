@@ -12,6 +12,8 @@ I design and build Shopify storefronts, WordPress service websites, React interf
 - [Tampa WordPress development](https://prowebdevsolutions.com/tampa-wordpress-development/)
 - [Clearwater web design](https://prowebdevsolutions.com/clearwater-web-design/)
 - [Clearwater web development](https://prowebdevsolutions.com/clearwater-web-development/)
+- [Clearwater Shopify development](https://prowebdevsolutions.com/clearwater-shopify-development/)
+- [Clearwater WordPress development](https://prowebdevsolutions.com/clearwater-wordpress-development/)
 
 ## Selected work
 
@@ -21,6 +23,13 @@ I design and build Shopify storefronts, WordPress service websites, React interf
 - [Cobblehaus](https://prowebdevsolutions.com/work/cobblehaus/) — a multi-location brewery website built around taproom discovery, events, and visits.
 - [KiOhana](https://prowebdevsolutions.com/work/kiohana/) — a sensitive care-services marketplace for family planning, providers, and memorial needs.
 - [Daily CS Nades](https://prowebdevsolutions.com/work/daily-cs-nades/) — a Next.js CS2 utility directory indexing 2,746 professional grenade events.
+
+## Verified business profiles
+
+- [Google Business Profile](https://www.google.com/maps?cid=3366422596187035330)
+- [ProWebDevSolutions on LinkedIn](https://www.linkedin.com/company/prowebdevsolutions/)
+- [Neil Gerbe on LinkedIn](https://www.linkedin.com/in/neil-gerbe)
+- [Active Florida business registration](https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=flal-l24000277419-d6679ab3-5ff6-4861-b655-87ebb6a8cf0f&directionType=CurrentList&inquirytype=EntityName&listNameOrder=PROWEALTHADVISORS+L150000470930&searchNameOrder=PROWEBDEVSOLUTIONS+L240002774190&searchTerm=PRO+WATER+)
 
 ## Start a project
 
